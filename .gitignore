@@ -1,0 +1,20 @@
+# Dependencias en cualquier nivel
+node_modules/
+
+# Variables de entorno en cualquier nivel
+.env
+.env.*
+
+# Configuraciones de VS Code en cualquier nivel
+.vscode/
+
+# Archivos de base de datos (SQL)
+# Si quieres ignorar todos los respaldos SQL:
+# *.sql
+
+# Archivos pesados de logs
+*.log
+
+# Carpetas de distribución de Vite (Frontend)
+dist/
+

@@ -1,0 +1,395 @@
+/* SecctionMain */
+
+.sectionMain{
+    width:100%;
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sectionMenu{
+    width: 100%;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: center;
+}
+.sectionPanel{
+    /* padding-top: 3em;  */
+    width: 100%;
+    /* border: 1px solid black; */
+    display:flex;
+    justify-content: center;
+}
+
+.navigation{
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 5px;
+}
+
+.sectionNavigation1 button{
+    margin-right: 5px;
+}
+.navigationQ{
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 10px;
+}
+
+.sectionNavigationQDate{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.sectionNavigationQOptions{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.sectionNavigationQOptions .product{
+    width: 100%;
+}
+
+.sectionNavigationQOptions #product{
+    width: 335px;
+}
+.sectionQSupplierInvoice{
+    display: flex;
+    margin: 5px;
+}
+.sectionQSupplierInvoice input{
+    width: 100px;
+    margin: 0 2px;
+}
+.sectionQBranchEmployee{
+    display: flex;
+    margin: 5px;
+}
+.sectionQBranchEmployee input{
+    width: 100px;
+    margin: 0 2px;
+}
+
+.sectionNavigationQSearchReport{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    
+/* justify-content: space-between ; */
+}
+.searchReport button{
+    margin-right: 10px;
+
+}
+.sectionNavigation2Q{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.sectionSearch{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+
+.sectionSearch input{
+    width: 450px;
+    border-radius: 10px;
+}
+
+.sectionAdd button{
+    margin-right: 5px;
+}
+/*SECTION FOOTER*/
+.sectionFooter{
+    display: flex;
+    justify-content: space-between;
+}
+.sectionFooter button{
+    padding: 5px;
+    margin:0 3px;
+    font-size: 12px;
+}
+.sectionOptions{
+    padding: 5px;
+}
+.sectionPagination{
+    padding: 5px;    
+}
+.sectionPagination button{
+    margin:0 3px;
+}
+.sectionTotals{
+    padding-right: 15px;
+}
+.total{
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.sectionShow{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+.totalRegistros{
+    padding-right: 10px;
+}
+/* .totalRegistrosD{
+    justify-content: right;
+} */
+
+.totalRegistrosQI{
+    display: flex;
+    flex-direction: column;
+    margin-right: 20px;
+}
+.pagination button{
+    margin:0px 1px;
+}
+.detalle{
+    color: red;
+    
+}
+.sinDetalle{
+    color: #08671b;
+}
+
+/* Reset básico */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* Estilo común para todas las tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    /* border-collapse: separate; */
+    background-color: white;
+    text-align: left;
+    overflow: hidden; /* Recortar contenido que sobresalga */
+    border-radius: 12px; /* Redondear bordes */
+    margin-bottom: 10px;
+    border: 1px solid #ccc; /*Añadir un borde general*/
+}
+
+th {
+    padding: 10px;
+    background-color: #08671b;
+    color: white;
+    font-family: 'Courier New', monospace;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Opcional: Estilo para las esquinas visibles */
+/* table > tbody > tr:first-child > td:first-child { 
+    border-top-left-radius: 12px;
+}
+table > tbody > tr:first-child > td:last-child {
+    border-top-right-radius: 12px;
+}
+table > tbody > tr:last-child > td:first-child { 
+    border-bottom-left-radius: 12px;
+}
+table > tbody > tr:last-child > td:last-child {
+    border-bottom-right-radius: 12px;
+} */
+
+.asterisk-note{
+    margin-left: 20px;
+    margin-bottom: 15px;
+    font-style: italic;
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+.smallCheckbox{
+    /* padding: 0px;*/
+    width: 15px; /* Tamaño base */
+    height: 15px;
+    transform: scale(0.8); /* Escala el tamaño al 80% */
+    margin: 0px; /* Espaciado alrededor */
+    cursor: pointer; /* Cambia el cursor al pasar sobre él */
+}
+  /* .smallCheckbox:hover { */
+  /* box-shadow: 0 0 4px rgba(0, 0, 0, 0.3); */
+  /* box-shadow: 0 0 4px rgba(37, 146, 37, 0.6); Sombra verde */
+  /* } */
+
+/* .smallCheckbox:checked {*/
+/*  accent-color: #6c63ff; /* Color del checkbox al estar marcado (moderno) */
+/* } */
+
+td {
+    padding: 5px;
+    border: 1px solid #ddd;
+    font-family: 'Roboto', Arial, sans-serif;
+    font-size: 12px;
+    text-align: center;
+}
+
+table td input {
+  width: 100%; 
+  height: 100%; 
+  box-sizing: border-box; 
+  padding: 2px; 
+  margin: 1px; 
+  border: 1px solid black; 
+  text-align: center;
+}
+
+/* Botones comunes */
+button {
+    background-color:#566058;
+    color: #fff;
+    border: none;
+    margin: 0;
+    padding: 8px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* button:hover {
+    background-color: #0056b3;
+} */
+
+/* Efecto hover para botones habilitados */
+button:hover:not(:disabled) {
+    background-color: #0056b3;
+}
+
+/* Estilo para botones deshabilitados */
+button:disabled {
+    opacity: 0.5; /* Hacer el botón opaco */
+    cursor: not-allowed; /* Cambiar el cursor a 'no permitido' */
+    background-color: #566058; /* Mantener el color de fondo */
+}
+
+/* Estilo para inputs */
+input {
+    margin: 5px 0;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    text-align: center;
+}
+
+input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.title{
+   text-align: center; 
+}
+
+/*Registro de productos*/
+
+.sectionHead{
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+}
+
+.RTitulo1{
+    margin-bottom: 15px;
+}
+.RTitulo2{
+    margin-left: 20px;
+    margin-bottom: 15px;
+    font-style: italic;
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+.RTotal{
+    padding: 0;
+    font-size: 18px;
+    font-weight:500;
+}
+#RTotalD{
+    /* background-color:#ddd; */
+    height: 95%;
+    border-radius: 5px;
+    /* border: 1px solid black; */
+}
+/* .RRow{
+    height: 20px;
+} */
+
+.RRow td{
+    padding: 2px;
+}
+/*Altura de las filas de la tabla en funcion a su contenido de tipo input*/
+.RRow input{
+    height: 22px;
+    padding: 0;
+    border: 1px  solid beige;
+}
+.RRow input:hover{
+    /* border-color: #6c63ff; Color del borde al pasar el cursor */
+    border-color: #03632d; /* Color del borde al pasar el cursor */
+    /* box-shadow: 0 0 4px #7ebd4c; */
+}
+.RRow input:focus{
+    /* border-color: #6c63ff; Color del borde al pasar el cursor */
+    border-color: #03632d; /* Color del borde al pasar el cursor */
+    /* box-shadow: 0 0 4px #7ebd4c; */
+}
+.RNum{
+    font-size: 12px;
+}
+.RSectionOptions{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 10px;
+}
+.RSectionSubOption1{
+    display: flex;
+}
+.RSectionSubOption1 div{
+    margin-left: 5px;
+}
+.RSectionSubOption2{
+    margin-right: 7px;
+}
+.RSectionOption3{
+    margin-right: 30px;
+}
+
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+.modalContent {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  min-width: 400px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.modalActions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}

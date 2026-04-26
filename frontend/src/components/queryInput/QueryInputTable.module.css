@@ -1,0 +1,124 @@
+
+/* Contenedor scrollable */
+.QITablaWrapper {
+  width: 100%;
+  overflow-x: auto; /* habilita scroll horizontal si no entra */
+}
+
+/* ===== Tabla principal de ingresos ===== */
+#QITablaPrincipal {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 950px; /* asegura que no se aplaste demasiado */
+}
+
+#QITablaPrincipal th,
+#QITablaPrincipal td {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle; /* centra verticalmente el texto */
+}
+
+/* ===== Distribución de anchos (≈100%) ===== */
+#QINum { width: 3%; min-width: 20px; }
+#QIUsuario { width: 6%; min-width: 20px; }
+#QIFechaIngreso { width: 10%; min-width: 20px; }
+#QINumIngreso { width: 5%; min-width: 20px; }
+#QINitProveedor { width: 10%; min-width: 20px; }
+#QINombreProveedor { width: 17%; min-width: 20px}
+#QIFactura { width: 5%; min-width: 20px; }
+#QINombreProducto {width: 17%; min-width: 20px;}
+#QIPrecio { width: 6%; min-width: 20px; }
+#QICantidad { width: 2%; min-width: 20px; }
+#QITotal { width:7%; min-width: 20px; font-weight: bold; }
+#QITotalSinIva { width: 7%; min-width: 20px; }
+#QIObservacion { width: 3%; min-width: 20px; }
+#QISimbolo { width: 2%; min-width: 20px; }
+
+.QITotalData{
+  text-align: right;
+  font-size: 15px;
+  padding:10px;
+}
+
+.QITotalGeneral{
+    text-align: right;
+    font-weight: bold;
+    padding-right:10px;
+    font-size: 14px;
+}
+.QITotalSum{
+    font-Weight:bold;
+    text-align: right;
+    padding-right: 9px;
+    font-size: 16px;
+}
+
+/* wrapper con overflow visible */
+.QIObservacionWrapper {
+  position: relative;
+  overflow: visible !important; /* permite que el tooltip salga */
+}
+
+.QIObservacion {
+  max-width: 200px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+
+
+/* Sub Tabla dentro de un registro */
+#QITablaDetalle {
+  width: 100%;               /* que use todo el espacio disponible */
+  border-collapse: collapse; /* unifica bordes */
+  margin-top: 5px;
+  font-size: 13px;           /* más pequeña que la principal */
+}
+
+/* Encabezado de la subtabla */
+#QITablaDetalle thead th {
+  background-color: #419108; /* verde más suave que el principal */
+  color: #f8faf8;            /* texto claro */
+  font-weight: bold;
+}
+
+#QITablaDetalle th {
+  padding: 6px;
+  text-align: center;
+  border-bottom: 1px solid #aaa;
+}
+
+#QITablaDetalle td {
+  padding: 5px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Ancho de columnas de la subtabla */
+#QICodigoDeIngreso {
+  width: 4%;
+}
+#QIFechaDeIngreso {
+  width: 16%;
+}
+#QICantidadSalidaDetalle {
+  width: 10%;
+}
+#QISucursal {
+  width: 30%;
+}
+#QIReceptor {
+  width: 30%; /* espacio mayor al receptor */
+}
+#QISaldo {
+  width: 20%; /* espacio mayor al receptor */
+}
+
+
+
+

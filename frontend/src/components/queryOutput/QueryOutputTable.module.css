@@ -1,0 +1,125 @@
+/* Contenedor scrollable */
+.QSTablaWrapper {
+  width: 100%;
+  overflow-x: auto; /* habilita scroll horizontal si no entra */
+}
+
+/* ===== Tabla principal de salidas ===== */
+#QSTablaPrincipal {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 950px; /* asegura que no se aplaste demasiado */
+}
+
+#QSTablaPrincipal th,
+#QSTablaPrincipal td {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle; /* centra verticalmente el texto */
+}
+
+/* ===== Distribución de anchos (≈100%) ===== */
+#QSNum { width: 3%; min-width: 20px; }
+#QSUsuario { width: 6%; min-width: 20px; }
+#QSFechaSalida { width: 10%; min-width: 20px; }
+#QSNumSalida { width: 5%; min-width: 20px; }
+#QSNombreProducto { width: 18%; min-width: 20px; }
+#QSSucursal { width: 18%; min-width: 20px; }
+#QSReceptorProducto { width: 18%; min-width: 20px; }
+#QSCantidadRetirada { width: 2%; min-width: 20px; }
+#QSTotal { width: 6%; min-width: 20px; font-weight: bold; }
+#QSTotalSinIva { width: 6%; min-width: 20px; text-align: right; }
+#QSObservacion { width: 6%; min-width: 20px; }
+#QSSimbolo { width: 2%; min-width: 20px; }
+
+
+
+/* ===== Datos numéricos alineados a la derecha ===== */
+.QSTotalData {
+  text-align: right;
+  font-size: 15px;
+  padding:10px;
+}
+
+.QSTotalGeneral{
+    text-align: right;
+    font-weight: bold;
+    padding-right:10px;
+    font-size: 14px;
+}
+.QSTotalSum{
+    font-Weight:bold;
+    text-align: right;
+    padding-right: 9px;
+    font-size: 16px;
+}
+
+/* wrapper con overflow visible */
+.QSObservacionWrapper {
+  position: relative;
+  overflow: visible !important; /* permite que el tooltip salga */
+}
+
+.QSObservacion {
+  max-width: 200px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+
+
+/* Sub Tabla dentro de un registro */
+#QSTablaDetalle {
+  width: 100%;              /* Mejor que 60%, para que use todo el espacio disponible */
+  border-collapse: collapse; /* Unifica los bordes */
+  margin-top: 5px;
+  font-size: 13px;           /* Un poco más pequeña que la tabla principal */
+}
+
+/* Encabezado de la subtabla */
+#QSTablaDetalle thead th {
+ 
+  background-color: #419108; /* verde muy suave */
+  color: #f8faf8;           /* verde más oscuro para contraste */
+
+  font-weight: bold;
+}
+
+#QSTablaDetalle th {
+  padding: 6px;
+  text-align: center;
+  border-bottom: 1px solid #aaa;
+}
+
+#QSTablaDetalle td {
+  padding: 5px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Ancho de columnas de la subtabla */
+#QSCodigoDeIngreso {
+  width: 5%;
+}
+#QSNumFactura {
+  width: 10%;
+}
+#QSFechaDeIngreso {
+  width: 22%;
+}
+#QSCantidadSalidaDetalle {
+  width: 10%;
+}
+#QSPrecioUnitario {
+  width: 13%;
+}
+#QSTotalSalidaDetalle {
+  width: 15%;
+}
+#QSUsuarioIngreso {
+  width: 25%; /* 👈 si quieres darle más espacio al usuario */
+}

@@ -1,0 +1,70 @@
+ /* La tabla se adapta al contenedor */
+.table {
+  width: 100%;
+  height: 100%;
+  border-collapse: collapse;
+  table-layout: fixed; /* 👈 obligatorio para que los % se respeten */
+  font-size: 0.9rem;
+}
+
+ .sectionBarra{
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+ }
+
+ .titleUser{
+    text-align: center;
+    margin: 10px;
+ }
+
+ .input{
+    height: 30px;
+    border-radius:10px;
+ }
+
+ .select{
+    height: 30px;
+    margin-top: 8px;
+    border-radius: 5px;
+    text-align: center;
+ }
+
+ .rol{
+    width: 160px;
+ }
+
+ .optionUser{
+    display: flex;
+    justify-content: space-around;
+ }
+
+ #createUpdate{
+    width: 90px;
+    height: 35px;
+ }
+
+
+#UNum{
+    width: 5%;
+}
+#UUserName{
+    width: 12%;
+}
+#URol{
+    width: 12%;
+}
+
+#ULastName{
+    width: 20%;
+}
+#UEmail{
+    width: 15%;
+}
+#UState{
+    width: 10%;
+}
+
+#UAction{
+    width: 20%;
+}

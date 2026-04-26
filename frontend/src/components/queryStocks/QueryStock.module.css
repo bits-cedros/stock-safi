@@ -1,0 +1,168 @@
+
+/* Contenedor principal */
+.sectionPanel {
+  width: 98vw;     /* 👉 ancho relativo a la ventana, con un poco de margen */
+  height: 95vh;    /* 👉 alto relativo a la ventana */
+  margin: 0 auto;  /* 👉 centra la tabla horizontalmente */
+  padding: 1rem;   /* 👉 espacio interno */
+  box-sizing: border-box;
+  background-color: #fff; /* opcional: fondo */
+  border-radius: 8px;     /* opcional: bordes redondeados */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* opcional: sombra */
+}
+
+.title{
+    text-align: center;
+}
+
+.containerSearch{
+    display: flex;
+    justify-content: space-between;
+}
+
+ .input{
+    height: 35px;
+    width: 250px;
+    border-radius:10px;
+ }
+
+ #productsWithStock{
+    width: 200px;
+ }
+ #SelectProductsWithStock{
+    margin-right:10px;
+ }
+
+
+/* La tabla se adapta al contenedor */
+.table {
+  width: 100%;
+  height: 100%;
+  border-collapse: collapse;
+  table-layout: fixed; /* 👈 obligatorio para que los % se respeten */
+  font-size: 0.9rem;
+}
+
+/* Encabezados */
+.table th {
+  background-color: #f4f4f4;
+  text-align: left;
+  padding: 0.4rem;
+  border: 1px solid #ddd;
+}
+
+/* Celdas */
+.table td {
+  padding: 0.4rem;
+  border: 1px solid #ddd;
+  word-wrap: break-word; /* ajusta texto largo */
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+/* ====== CONFIGURACIÓN DE ANCHOS DE COLUMNAS ====== */
+/* Ajusta estos % para tu tabla de productos */
+
+#QSTNum{
+    width: 5%;
+}
+#QSTName{
+    width: 40%;
+}
+#QSTQuantity{
+    width: 10%;
+}
+
+#QSTTotalInStock{
+    width: 20%;
+}
+#QSTTotalWithOutIva{
+    width: 20%;
+}
+#QSTSimbol{
+    width: 7%;
+}
+
+#QSTDSimbolWithOut{
+    color: red;
+}
+
+
+
+/* Estilos opcionales para inputs dentro de celdas */
+.tdInput input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.2rem;
+}
+
+#QSTDQuantity{
+    width: 20%;
+    padding-right: 10px;
+    font-size: 14px;
+}
+
+#QSTDTotalInStock{
+    width: 20%;
+    text-align: right;
+    padding-right: 10px;
+    font-size: 14px;
+}
+
+#QSTDTotalWithOutIva{
+    width: 20%;
+    text-align: right;
+    padding-right: 10px;
+    font-size: 14px;
+}
+
+.titleCategory{
+    background-color: rgb(241, 245, 243);
+    color: #419108;
+    border-radius: 5px;
+}
+
+
+/* Sub Tabla dentro de un registro */
+#QSTDDetalle {
+  width: 50%;              /* Mejor que 60%, para que use todo el espacio disponible */
+  border-collapse: collapse; /* Unifica los bordes */
+  margin-top: 5px;
+  font-size: 13px;           /* Un poco más pequeña que la tabla principal */
+}
+
+/* Encabezado de la subtabla */
+#QSTDDetalle thead th {
+ 
+  background-color: #419108; /* verde muy suave */
+  color: #f8faf8;           /* verde más oscuro para contraste */
+
+  font-weight: bold;
+}
+
+#QSTDDetalle th {
+  padding: 6px;
+  text-align: center;
+  border-bottom: 1px solid #aaa;
+}
+
+
+/* Ancho de columnas de la subtabla */
+#QSTDCodIngreso {
+  width: 5%;
+}
+#QSTDUsuario {
+  width: 20%;
+}
+#QSTDFechaIngreso {
+  width: 25%;
+}
+#QSTDCantidad {
+  width: 15%;
+}
+#QSTDPrecioUnitario {
+  width: 10;
+}
+#QSTDTotal {
+  width: 20%;
+}

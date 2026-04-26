@@ -1,0 +1,10 @@
+.sectionQuery{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.sectionOption{
+  display: flex;
+
+}

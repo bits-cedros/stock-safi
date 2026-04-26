@@ -1,0 +1,60 @@
+.sectionPanel{
+    margin: 10px;
+    width: 95%;
+}
+#ONum{
+    width: 3%;
+}
+#SCodigoProducto{
+    width: 5%;
+}
+#SNombreProducto{
+    width: 20%;
+}
+#SCantidadEnStock{
+    width: 7%;
+}
+#SCantidadRetirar{
+    width: 7%;
+}
+#SSaldoEnStock{
+    width: 7%;
+}
+#SReceptor{
+    width: 17%;
+}
+#SSucursal{
+    width: 17%;
+}
+#IObservacion{
+    width: 15%;
+}
+#ICheck{
+    width: 2%;
+}
+#PAction{
+    width: 10%;
+}
+#PCheck{
+    width: 2%;
+}
+
+.PEdicion{
+    padding: 0;
+}
+
+.PTDEdicion{
+    padding: 5px 0px;
+}
+
+#PEditar{
+ height: 25px;   
+ padding: 5px 8px;
+ margin: 0px 9px;
+}
+
+#PEliminar{
+ height: 25px;   
+ padding: 5px 8px;
+ margin: 0px 9px;
+}

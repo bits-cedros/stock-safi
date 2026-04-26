@@ -1,0 +1,66 @@
+.sectionPanel{
+    margin: 10px;
+    width: 95%;
+}
+#INum{
+    width: 3%;
+}
+#ICodigoProducto{
+    width: 5%;
+}
+#INombreProducto{
+    width: 20%;
+}
+#INitProveedor{
+    width: 8%;
+}
+#INombreProveedor{
+    width: 20%;
+}
+#IFactura{
+    width: 4%;
+}
+#ICantidad{
+    width: 3%;
+}
+#IPrecioUnitario{
+    width: 7%;
+}
+#ITotal{
+    width: 10%;
+}
+#IObservacion{
+    width: 18%
+}
+#ICheck{
+    width: 2%;
+}
+#PAction{
+    width: 10%;
+}
+#PCheck{
+    width: 2%;
+}
+
+.PEdicion{
+    padding: 0;
+}
+
+.PTDEdicion{
+    padding: 5px 0px;
+}
+
+#PEditar{
+ height: 25px;   
+ padding: 5px 8px;
+ margin: 0px 9px;
+}
+
+#PEliminar{
+ height: 25px;   
+ padding: 5px 8px;
+ margin: 0px 9px;
+}
+
+
+
