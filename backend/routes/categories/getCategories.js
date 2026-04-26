@@ -6,7 +6,7 @@ const { authenticateToken, authorizeRoles } = require("../../middlewares/authMid
 const routePermissions = require("../../config/routePermissions");
 
 // Importar el controlador de productos
-const { getCategories } = require("../../controllers/CategoriesControllers/getCategoriesController");
+const { getCategories } = require("../../controllers/categoriesControllers/getCategoriesController");
 
 // Definir la ruta con middlewares
 router.get(
